@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+ENV/
+
+# Raw NPCI exports & local database dumps (keep sql/ scripts and data/clean/)
+Data_raw/
+*.sqlite
+*.sqlite3
+
+# Power BI temp / lock files (keep UPI_Growth_Dashboard.pbix)
+~$*.pbix
+*.pbit.tmp
+
+# OS & editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
